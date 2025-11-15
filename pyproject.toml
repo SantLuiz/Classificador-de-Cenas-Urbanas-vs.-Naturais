@@ -1,0 +1,15 @@
+[project]
+name = "trabalho-modelo-ia"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "matplotlib>=3.9.4",
+    "opencv-python>=4.12.0.88",
+    "pandas>=2.3.3",
+    "pillow>=11.3.0",
+    "scikit-learn>=1.6.1",
+    "seaborn>=0.13.2",
+    "tensorflow>=2.20.0",
+]
